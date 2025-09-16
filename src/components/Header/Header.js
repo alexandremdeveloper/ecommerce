@@ -1,15 +1,23 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import imageMenu from '../../assets/image-menu.png';
 
-const Header = () => {
-    <header style={{ padding: '1rem', background: '#1976d2', color: '#fff' }}>
-    <nav>
-      <Link to="/" style={{ color: '#fff', marginRight: '1rem' }}>Home</Link>
-      <Link to="/products" style={{ color: '#fff', marginRight: '1rem' }}>Produtos</Link>
-      <Link to="/cart" style={{ color: '#fff', marginRight: '1rem' }}>Carrinho</Link>
-      <Link to="/login" style={{ color: '#fff' }}>Login</Link>
-    </nav>
+const Header = () => (
+  <header className="custom-header">
+    <div className="header-content">
+      <div className="logo-area">
+        <img src={imageMenu} alt="Logo" className="menu-image" />
+        <span className="brand">flower<span className="brand-bold">obsession</span></span>
+      </div>
+      <nav className="nav-links">
+        <Link to="/">HOME</Link>
+        <Link to="/products">PRODUTOS</Link>
+        <Link to="/cart">CARRINHO</Link>
+        <Link to="/login">LOGIN</Link>
+      </nav>
+      <button className="vip-btn">I'M VIP</button>
+    </div>
   </header>
-}
+);
 
 export default Header;
